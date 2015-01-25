@@ -17,9 +17,9 @@ Let's create an imaginary cluster of ten nodes, which we'll call "node0" through
 
 For our example, we'll assume that the cluster is fully connected (all the nodes know about each other, none are failing, all are writable, etc). The cluster is configured to replicate data to three nodes.
 
-Now, a client uploads a simple text file with the content "hello\n" to node0. At a high level, node0 is going to compute a SHA1 hash of the contents of the file, pick three different nodes, and tell those nodes to store the file, then give the client back the SHA1 hash so it can retrieve it later.
+Now, a client uploads a simple text file with the content `hello\n` to node0. At a high level, node0 is going to compute a SHA1 hash of the contents of the file, pick three different nodes, and tell those nodes to store the file, then give the client back the SHA1 hash so it can retrieve it later.
 
-So, the first thing that node0 does is compute the SHA1 hash of "hello\n", which is "f572d396fae9206628714fb2ce00f72e94f2258f".
+So, the first thing that node0 does is compute the SHA1 hash of `hello\n`, which is "f572d396fae9206628714fb2ce00f72e94f2258f".
 
 Next, it has to pick three nodes to send that file to. This is where the Ring comes in and is the focus of this example.
 
