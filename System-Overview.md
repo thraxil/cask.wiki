@@ -1,4 +1,4 @@
-Cask is a [content-addressable storage cluster](http://en.wikipedia.org/wiki/Content-addressable_storage). It aims for high availability, durability, and very little operations overhead. It has a basic external REST API and has pluggable storage backends.
+Cask is a [content-addressable storage](http://en.wikipedia.org/wiki/Content-addressable_storage) cluster. It aims for high availability, durability, and very little operations overhead. It has a basic external REST API and has pluggable storage backends.
 
 Currently, the sweet spot is for making use of commodity hardware (large, inexpensive, but unreliable consumer hard drives) to store large amounts of infrequently changing data. Cask is not intended to be user-facing, but rather is a component to handle storage for another application (or applications).
 
