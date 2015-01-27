@@ -13,3 +13,5 @@ A Cask cluster consists of one or more Nodes (fewer than three is probably not w
 The nodes discover each other via a [[Gossip]] protocol. When a file is uploaded to any node in the cluster (via a REST interaction), that node distributes copies of the file to N different nodes (determined by [[The Ring]]) and gives the client a key that it can use to later retrieve the file from any node of the cluster.
 
 The cluster is self-balancing and self-repairing. If a node dies (hard drive failure, network goes down, explosion, etc), the rest of the cluster maintains availability and eventually replaces the copies that were stored on the dead node so that a full N copies are again available in the network. When a new node joins the cluster, file copies move onto it until the work and storage load is balanced evenly across the cluster. See the section on [[Active Anti Entropy]] for more details.
+
+Cask is heavily inspired by Tahoe-LAFS and Riak.
