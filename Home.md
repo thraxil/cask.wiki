@@ -5,3 +5,4 @@ Cask was written for my own use, but also as a tool for me to learn more about d
 * [[Gossip]]
 * [[Active Anti Entropy]]
 * [[Read Repair]]
+* [[What Can Possibly Go Wrong?]]
