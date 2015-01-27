@@ -102,5 +102,5 @@ The implementation of that ties together the whole Ring implementation. So what 
 
 Let's go back to our example. In our case, it would be `index = 156` where the keys go from "ef838d00..." to "fa191b7...", which are on either side of our target. So `ring[156:]` (in Python-ish slice syntax) becomes the front of the new list and `ring[:156]` gets put after it. Go's slices make this an efficient operation. The actual code that does it is:
 
-    reordered := make([]RingEntry, len(ring))
+    reordered := make([]ringEntry, len(ring))
     reordered = append(ring[partitionIndex:], ring[:partitionIndex]...)
