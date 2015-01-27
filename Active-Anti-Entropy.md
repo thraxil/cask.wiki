@@ -2,7 +2,7 @@ Active Anti Entropy (AAE) is a fairly simple idea, inspired by Riak.
 
 At a basic level, each Cask node periodically goes through the files that it has stored, looks at each, makes sure no corruption has happened, and makes sure that the file is replicated to enough other nodes in the cluster.
 
-If you have a cluster with 10 nodes and every file is replicated to 3 different nodes and one of those nodes catches fire, you won't have permanently lost any data, but every file that had a replica stored on that node is now down to only two replicas in the cluster. If you lose another node, you still won't have permanently lost any data, but some portion of the files on the remaining eight nodes will be down to only a single copy. Losing a third node in the cluster will then basically guarantee that you see permanent data loss.
+Without AAE, if you have a cluster with 10 nodes and every file is replicated to 3 different nodes and one of those nodes catches fire, you won't have permanently lost any data, but every file that had a replica stored on that node is now down to only two replicas in the cluster. If you lose another node, you still won't have permanently lost any data, but some portion of the files on the remaining eight nodes will be down to only a single copy. Losing a third node in the cluster will then basically guarantee that you see permanent data loss.
 
 AAE runs in the background and attempts to reverse the damage of lost nodes or other dangers like hard drive corruption on a node that might otherwise not be detected until it's too late.
 
