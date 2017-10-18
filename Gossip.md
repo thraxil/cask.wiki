@@ -1,6 +1,6 @@
 For Cask to operate most efficiently, it's important for all the nodes to relatively quickly converge on the same view of the overall cluster. In other words, each node in the cluster should know about the existence of every other node. If a new node joins the cluster, it needs to be told about all the other nodes, and all the other nodes need to learn about it.
 
-*Note:* As of 2017, Cask has switched to using [hashicorp/memberlist](https://godoc.org/github.com/hashicorp/memberlist) for the gossip and failure detection implementation instead of using its own. The rest of this document is now outdated, but I'm leaving it up in case you're curious. FWIW, the built-in gossip in Cask worked fine; switching to memberlist just let us remove a bunch of code and lean on a more widely used component instead.
+**Note:** As of 2017, Cask has switched to using [hashicorp/memberlist](https://godoc.org/github.com/hashicorp/memberlist) for the gossip and failure detection implementation instead of using its own. The rest of this document is now outdated, but I'm leaving it up in case you're curious. FWIW, the built-in gossip in Cask worked fine; switching to memberlist just let us remove a bunch of code and lean on a more widely used component instead.
 
 ----
 
